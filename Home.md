@@ -7,7 +7,7 @@ J'aborde l'utilisation combinée de MAVEN + ECLIPSE + GITHUB
 
 Les autres pages :
 
-[Installation](sss)
+[Installation](Installation-à-partir-de-la-distribution-binaire)
 Contributeurs
 Licence
 
